@@ -1,4 +1,4 @@
-Welcome to the to_do wiki!
+Welcome to **to_do**.
 
 Maecenas ullamcorper, dui et placerat feugiat, eros pede varius nisi, condimentum viverra felis nunc et lorem. Nullam accumsan lorem in dui.
 
